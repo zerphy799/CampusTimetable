@@ -1,0 +1,46 @@
+{
+  "demo-a.xlsx": {
+    "1st year": {
+      "normal": 40,
+      "selfStudy": 160,
+      "sha256": "eb0d7a09b69d32cf1858258a55743b3a51bc9c20c52ac94b3ae49ef826d374c9"
+    },
+    "2nd year": {
+      "normal": 152,
+      "selfStudy": 228,
+      "sha256": "bfd401748e6e3e540cf122bb6b131e2df0821346aba4d7532e3309276d01de54"
+    },
+    "3rd year": {
+      "normal": 144,
+      "selfStudy": 96,
+      "sha256": "6e279ee8f749573e38785278eeb7639567e1b89244c8335399722f61ef8b121f"
+    },
+    "4th year": {
+      "normal": 208,
+      "selfStudy": 52,
+      "sha256": "1c47a8ad91614398729242193a29e3f6989899e9e851420275a6700f7b36d662"
+    }
+  },
+  "demo-b.xlsx": {
+    "1st year": {
+      "normal": 40,
+      "selfStudy": 160,
+      "sha256": "f6352bd605730df8105203a684936c5242c93056299a01fb9b6387ee46adf2ce"
+    },
+    "2nd year": {
+      "normal": 152,
+      "selfStudy": 228,
+      "sha256": "553ae271635c276376192685a5d219afc93cdd7c48edbaf2827bd8154475f1ce"
+    },
+    "3rd year": {
+      "normal": 144,
+      "selfStudy": 96,
+      "sha256": "11835500d5f58bd8577e1f13b7fc3bdf6a4d6472261270022be69c8b25888efc"
+    },
+    "4th year": {
+      "normal": 208,
+      "selfStudy": 52,
+      "sha256": "9b47bb5ac38eff9365c92a11b99e43a9a86861c037c7966d2d593d5f366512e3"
+    }
+  }
+}

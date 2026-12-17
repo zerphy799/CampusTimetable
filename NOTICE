@@ -1,0 +1,45 @@
+CampusTimetable / 校园课表助手
+
+The Apache License, Version 2.0 in LICENSE applies to this project's
+original code. Third-party works retain their respective licenses.
+
+Bundled components and adapted artwork
+- ZXing Core 3.5.3, ZXing authors, Apache-2.0 (QR code generation)
+  https://github.com/zxing/zxing
+  app/libs/core-3.5.3.jar SHA-256
+  8d8064c1636fdaef7189dd9055c7d59950a8940a12f2293956446ec3c109fd82
+- Gradle Wrapper 8.7, Gradle Inc. and contributors, Apache-2.0
+  https://github.com/gradle/gradle
+  gradle/wrapper/gradle-wrapper.jar SHA-256
+  cb0da6751c2b753a16ac168bb354870ebb1e162e9083f116729cec9c781156b8
+- Material Design Icons, Google, Apache-2.0
+  https://github.com/google/material-design-icons
+  The launcher foreground adapts the date_range vector for Android.
+
+Build-time dependencies
+AndroidX (including Compose, Material 3 and Room), Kotlin, kotlinx.coroutines
+and OkHttp are distributed under Apache-2.0. For dependency versions and
+test-only libraries, see gradle/libs.versions.toml and app/build.gradle.kts.
+
+jsoup 1.17.2 (https://jsoup.org/)
+The MIT License
+
+Copyright (c) 2009-2023 Jonathan Hedley <https://jsoup.org/>
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
